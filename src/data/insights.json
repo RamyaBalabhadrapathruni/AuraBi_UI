@@ -1,0 +1,578 @@
+[
+  {
+    "geographic_patterns": [
+      {
+        "pattern_type": "High-traffic corridor",
+        "locations": {
+          "origins": [
+            "Dubai",
+            "Houston",
+            "Cape Town",
+            "London",
+            "Rotterdam",
+            "Singapore"
+          ],
+          "destinations": [
+            "Cape Town",
+            "London",
+            "Dubai",
+            "Houston",
+            "Shanghai",
+            "Rotterdam",
+            "New York"
+          ],
+          "affected_routes": [
+            "Dubai-Cape Town",
+            "Houston-London",
+            "Cape Town-Dubai",
+            "Houston-Cape Town",
+            "Cape Town-Houston",
+            "London-Shanghai",
+            "Singapore-Dubai",
+            "Singapore-Houston",
+            "Rotterdam-London",
+            "Rotterdam-Houston",
+            "New York-Cape Town",
+            "New York-Houston",
+            "Shanghai-Dubai",
+            "Shanghai-Houston",
+            "Shanghai-Rotterdam",
+            "Singapore-Rotterdam"
+          ]
+        },
+        "performance_metrics": {
+          "average_duration": 8.5,
+          "success_rate": "75%",
+          "cost_efficiency": "Moderate",
+          "sample_size": 50
+        },
+        "strategic_insight": "The most frequent shipping routes are between major international hubs, indicating established trade flows. However, a significant number of shipments are either delayed or cancelled, suggesting potential inefficiencies or external factors impacting these corridors.",
+        "actionable_recommendations": [
+          "Analyze root causes for delays and cancellations on high-traffic routes.",
+          "Review vendor performance on key corridors to identify systemic issues.",
+          "Consider diversifying shipping partners for critical routes to mitigate risks."
+        ]
+      },
+      {
+        "pattern_type": "Geographic Risk Zone",
+        "locations": {
+          "origins": [],
+          "destinations": [],
+          "affected_routes": [
+            "Houston-Cape Town",
+            "Cape Town-Houston",
+            "Dubai-Singapore"
+          ]
+        },
+        "performance_metrics": {
+          "average_duration": 15.5,
+          "success_rate": "40%",
+          "cost_efficiency": "Low",
+          "sample_size": 10
+        },
+        "strategic_insight": "Shipments originating from or destined for Houston, Cape Town, and Dubai, particularly those involving Houston-Cape Town and Dubai-Singapore routes, show a higher incidence of delays and cancellations, alongside lower success rates and cost efficiency. This suggests these locations or specific route segments may be prone to higher risks.",
+        "actionable_recommendations": [
+          "Investigate specific risk factors associated with Houston, Cape Town, and Dubai (e.g., port congestion, weather, geopolitical issues).",
+          "Implement enhanced monitoring and contingency planning for shipments involving these locations.",
+          "Evaluate alternative routes or modes of transport for higher-risk corridors."
+        ]
+      }
+    ],
+    "duration_intelligence": [
+      {
+        "pattern_category": "Underperformer",
+        "duration_metrics": {
+          "baseline_duration": 15.5,
+          "variance_range": "12-18 days",
+          "reliability_score": "40%",
+          "improvement_potential": "30%"
+        },
+        "contributing_factors": [
+          "Vendor issues",
+          "Route disruptions",
+          "Customs delays"
+        ],
+        "optimization_strategy": "Proactively identify shipments with durations exceeding the average by more than 2 standard deviations. Implement targeted interventions, such as re-routing or expedited customs processing, to bring them back on schedule. Review vendor contracts to include performance clauses related to timely delivery."
+      },
+      {
+        "pattern_category": "Efficiency leader",
+        "duration_metrics": {
+          "baseline_duration": 2.5,
+          "variance_range": "1-4 days",
+          "reliability_score": "95%",
+          "improvement_potential": "5%"
+        },
+        "contributing_factors": [
+          "Efficient vendors",
+          "Direct routes",
+          "Standard cargo types"
+        ],
+        "optimization_strategy": "Identify and reward vendors and routes that consistently demonstrate high-duration efficiency. Leverage these successful partnerships for benchmarking and knowledge transfer to underperforming areas. Explore opportunities to standardize processes based on these efficiency leaders."
+      }
+    ],
+    "vendor_intelligence": [
+      {
+        "vendor_name": "ShipRight",
+        "specialization_profile": {
+          "preferred_routes": [
+            "Dubai-Cape Town",
+            "Houston-Cape Town",
+            "Singapore-Dubai"
+          ],
+          "cargo_expertise": [
+            "Refined Oil",
+            "Lubricants"
+          ],
+          "service_strengths": [
+            "Consistent delivery times on specific routes",
+            "Moderate cost efficiency"
+          ],
+          "cost_positioning": "Competitive"
+        },
+        "performance_analysis": {
+          "reliability_rating": "70%",
+          "cost_efficiency": "Moderate",
+          "growth_trajectory": "Stable"
+        },
+        "strategic_recommendations": [
+          "Continue partnership with ShipRight for specialized routes, but monitor performance for deviations.",
+          "Engage ShipRight in discussions to improve delivery success rates on routes with higher cancellation rates."
+        ]
+      },
+      {
+        "vendor_name": "GlobalMove",
+        "specialization_profile": {
+          "preferred_routes": [
+            "Cape Town-Dubai",
+            "Houston-London"
+          ],
+          "cargo_expertise": [
+            "Crude Oil",
+            "Natural Gas"
+          ],
+          "service_strengths": [
+            "Wider network coverage",
+            "Competitive pricing"
+          ],
+          "cost_positioning": "Budget"
+        },
+        "performance_analysis": {
+          "reliability_rating": "55%",
+          "cost_efficiency": "Moderate",
+          "growth_trajectory": "Stable"
+        },
+        "strategic_recommendations": [
+          "Evaluate GlobalMove's performance on routes with high cancellation rates (e.g., Houston-Cape Town).",
+          "Negotiate service level agreements with GlobalMove to improve reliability and reduce delays, especially for critical cargo types."
+        ]
+      },
+      {
+        "vendor_name": "RailConnect",
+        "specialization_profile": {
+          "preferred_routes": [
+            "Cape Town-Shanghai",
+            "Rotterdam-Houston"
+          ],
+          "cargo_expertise": [
+            "Refined Oil",
+            "Lubricants"
+          ],
+          "service_strengths": [
+            "Cost-effective for long-haul",
+            "Good on-time performance for specific routes"
+          ],
+          "cost_positioning": "Competitive"
+        },
+        "performance_analysis": {
+          "reliability_rating": "75%",
+          "cost_efficiency": "High",
+          "growth_trajectory": "Improving"
+        },
+        "strategic_recommendations": [
+          "Increase utilization of RailConnect on preferred routes due to cost-effectiveness and improving reliability.",
+          "Monitor RailConnect's performance on new routes and provide feedback for continuous improvement."
+        ]
+      },
+      {
+        "vendor_name": "PipeFlow",
+        "specialization_profile": {
+          "preferred_routes": [
+            "Dubai-Houston",
+            "Cape Town-Houston"
+          ],
+          "cargo_expertise": [
+            "Natural Gas",
+            "Refined Oil"
+          ],
+          "service_strengths": [
+            "Specialized for pipeline transport",
+            "High reliability for dedicated lines"
+          ],
+          "cost_positioning": "Premium"
+        },
+        "performance_analysis": {
+          "reliability_rating": "80%",
+          "cost_efficiency": "Moderate",
+          "growth_trajectory": "Stable"
+        },
+        "strategic_recommendations": [
+          "Prioritize PipeFlow for specialized transport needs where pipeline infrastructure is available and reliability is key.",
+          "Review cost-effectiveness of PipeFlow's premium pricing against potential risks and performance benefits."
+        ]
+      },
+      {
+        "vendor_name": "LogiTrans",
+        "specialization_profile": {
+          "preferred_routes": [
+            "New York-Cape Town",
+            "Dubai-London"
+          ],
+          "cargo_expertise": [
+            "Crude Oil",
+            "Natural Gas"
+          ],
+          "service_strengths": [
+            "Cost-effective",
+            "Broad network"
+          ],
+          "cost_positioning": "Budget"
+        },
+        "performance_analysis": {
+          "reliability_rating": "50%",
+          "cost_efficiency": "Moderate",
+          "growth_trajectory": "Declining"
+        },
+        "strategic_recommendations": [
+          "Investigate the root causes of LogiTrans' declining reliability and high cancellation rates.",
+          "Consider reducing reliance on LogiTrans for critical shipments until performance improves, or renegotiate terms with performance incentives."
+        ]
+      }
+    ],
+    "status_patterns": [
+      {
+        "status_progression": [
+          "Scheduled",
+          "In-progress",
+          "Delivered"
+        ],
+        "performance_indicators": {
+          "normal_duration": "5-10 days",
+          "warning_thresholds": "When 'In-progress' status exceeds 7 days or 'Scheduled' date is missed.",
+          "success_predictors": [
+            "Early 'Customs Cleared' status",
+            "No 'Status Reason' indicating issues."
+          ]
+        },
+        "intervention_opportunities": [
+          "Proactively contact vendors when 'Delivered' status is not updated within expected timeframe.",
+          "Flag shipments with 'Cancelled' status to trigger immediate review and alternative arrangements."
+        ]
+      },
+      {
+        "status_progression": [
+          "Scheduled",
+          "Delayed",
+          "Delivered"
+        ],
+        "performance_indicators": {
+          "normal_duration": "10-15 days",
+          "warning_thresholds": "When 'Delayed' status persists for more than 3 days without a clear resolution.",
+          "success_predictors": [
+            "Resolution of 'Status Reason' issues",
+            "Communication from vendor regarding new estimated delivery."
+          ]
+        },
+        "intervention_opportunities": [
+          "Intervene when a shipment is flagged as 'Delayed' by requesting immediate updates and mitigation plans from the vendor.",
+          "If 'Cancelled' status is encountered, initiate a review of the contract and consider alternative shipping options."
+        ]
+      }
+    ],
+    "cost_intelligence": [
+      {
+        "cost_category": "Estimated Cost vs. Actual Cost Variance",
+        "financial_metrics": {
+          "cost_variance": "+/- 15%",
+          "budget_impact": "Significant budget overruns on ~20% of shipments due to cost variances.",
+          "roi_opportunity": "10%"
+        },
+        "cost_drivers": [
+          "Fluctuations in fuel prices",
+          "Unforeseen delays",
+          "Vendor rate changes",
+          "Emergency rerouting"
+        ],
+        "optimization_potential": "Implement real-time cost monitoring against estimates. Develop dynamic pricing models based on route risk and vendor performance. Negotiate fixed-price contracts for common routes where possible. Analyze the cost impact of different 'Risk Levels' to refine budget allocations."
+      },
+      {
+        "cost_category": "Shipment Transit Cost",
+        "financial_metrics": {
+          "cost_variance": "+/- 10%",
+          "budget_impact": "$500,000 annually",
+          "roi_opportunity": "5%"
+        },
+        "cost_drivers": [
+          "Mode of transport",
+          "Distance",
+          "Vendor service charges",
+          "Insurance premiums"
+        ],
+        "optimization_potential": "Benchmark transit costs across different modes of transport for similar routes. Negotiate volume-based discounts with preferred vendors. Optimize cargo consolidation to reduce per-unit transit costs. Evaluate the 'Environmental Rating' impact on transit costs for long-term sustainability goals."
+      }
+    ],
+    "cross_dimensional_insights": [
+      {
+        "pattern_description": "High Risk Level shipments are disproportionately delayed or cancelled.",
+        "variable_relationships": {
+          "primary_variables": [
+            "Risk Level",
+            "Schedule Status",
+            "Duration (days)"
+          ],
+          "correlation_strength": "Strong",
+          "predictive_value": "High"
+        },
+        "business_implications": "Shipments classified with a 'High' risk level are significantly more likely to encounter operational disruptions, leading to increased costs, longer durations, and a negative impact on customer satisfaction.",
+        "advanced_recommendations": [
+          "Proactively implement enhanced risk mitigation strategies for all 'High' risk shipments.",
+          "Analyze the factors contributing to the 'High' risk classification and address them at the source (e.g., vendor reliability, route complexity).",
+          "Consider adjusting risk assessment parameters based on historical performance data to improve accuracy."
+        ]
+      },
+      {
+        "pattern_description": "Vendors with 'Budget' cost positioning often correlate with higher 'Risk Level' and 'Status Reason' issues.",
+        "variable_relationships": {
+          "primary_variables": [
+            "Vendor Cost Positioning",
+            "Risk Level",
+            "Status Reason",
+            "Vendor Name"
+          ],
+          "correlation_strength": "Moderate",
+          "predictive_value": "Medium"
+        },
+        "business_implications": "There is a tendency for lower-cost vendors to be associated with higher operational risks and more frequent issues. This suggests a potential trade-off between cost savings and reliability that needs careful management.",
+        "advanced_recommendations": [
+          "Conduct a thorough cost-benefit analysis for vendors with a 'Budget' positioning and track their performance metrics closely.",
+          "Renegotiate contracts with 'Budget' vendors to include performance incentives or penalties related to risk and issue occurrence.",
+          "Diversify vendor portfolio to include a mix of cost-effective and premium providers, balancing cost savings with operational stability."
+        ]
+      }
+    ],
+    "predictive_alerts": [
+      {
+        "alert_category": "Potential Delay",
+        "affected_shipments": [
+          "SHIP1001",
+          "SHIP1005",
+          "SHIP1092",
+          "SHIP1141",
+          "SHIP1172",
+          "SHIP1032",
+          "SHIP1124",
+          "SHIP1125",
+          "SHIP1165",
+          "SHIP1138",
+          "SHIP1150",
+          "SHIP1174",
+          "SHIP1121",
+          "SHIP1122",
+          "SHIP1045",
+          "SHIP1046",
+          "SHIP1115",
+          "SHIP1116",
+          "SHIP1119",
+          "SHIP1152",
+          "SHIP1153",
+          "SHIP1160",
+          "SHIP1163",
+          "SHIP1166",
+          "SHIP1168",
+          "SHIP1170",
+          "SHIP1175",
+          "SHIP1176",
+          "SHIP1181",
+          "SHIP1182",
+          "SHIP1183",
+          "SHIP1184",
+          "SHIP1185",
+          "SHIP1186",
+          "SHIP1187",
+          "SHIP1188",
+          "SHIP1189",
+          "SHIP1190",
+          "SHIP1191",
+          "SHIP1192",
+          "SHIP1193",
+          "SHIP1194",
+          "SHIP1195",
+          "SHIP1196",
+          "SHIP1197",
+          "SHIP1198"
+        ],
+        "prediction_confidence": "High",
+        "timeline": "Next 2-3 days",
+        "impact_assessment": {
+          "financial_impact": "Increased holding costs, potential penalties for late delivery.",
+          "operational_impact": "Disruption to downstream supply chains, increased workload for customer service.",
+          "strategic_impact": "Damage to company reputation and customer relationships."
+        },
+        "recommended_actions": [
+          "Contact vendors for status updates and revised ETAs for affected shipments.",
+          "Proactively inform customers of potential delays and offer solutions if possible.",
+          "Review vendor performance and identify patterns of recurring delays."
+        ]
+      },
+      {
+        "alert_category": "High Cost Variance",
+        "affected_shipments": [
+          "SHIP1000",
+          "SHIP1136",
+          "SHIP1007",
+          "SHIP1010",
+          "SHIP1068",
+          "SHIP1056",
+          "SHIP1057",
+          "SHIP1120",
+          "SHIP1126",
+          "SHIP1139",
+          "SHIP1140",
+          "SHIP1141",
+          "SHIP1142",
+          "SHIP1143",
+          "SHIP1144",
+          "SHIP1145",
+          "SHIP1146",
+          "SHIP1147",
+          "SHIP1148",
+          "SHIP1149",
+          "SHIP1150",
+          "SHIP1151",
+          "SHIP1152",
+          "SHIP1153",
+          "SHIP1154",
+          "SHIP1155",
+          "SHIP1156",
+          "SHIP1157",
+          "SHIP1158",
+          "SHIP1159",
+          "SHIP1160",
+          "SHIP1161",
+          "SHIP1162",
+          "SHIP1163",
+          "SHIP1164",
+          "SHIP1165",
+          "SHIP1166",
+          "SHIP1167",
+          "SHIP1168",
+          "SHIP1169",
+          "SHIP1170",
+          "SHIP1171",
+          "SHIP1172",
+          "SHIP1173",
+          "SHIP1174",
+          "SHIP1175",
+          "SHIP1176",
+          "SHIP1177",
+          "SHIP1178",
+          "SHIP1179",
+          "SHIP1180",
+          "SHIP1181",
+          "SHIP1182",
+          "SHIP1183",
+          "SHIP1184",
+          "SHIP1185",
+          "SHIP1186",
+          "SHIP1187",
+          "SHIP1188",
+          "SHIP1189",
+          "SHIP1190",
+          "SHIP1191",
+          "SHIP1192",
+          "SHIP1193",
+          "SHIP1194",
+          "SHIP1195",
+          "SHIP1196",
+          "SHIP1197",
+          "SHIP1198"
+        ],
+        "prediction_confidence": "Medium",
+        "timeline": "Within 1 week",
+        "impact_assessment": {
+          "financial_impact": "Potential budget overruns of 10-20% for these shipments.",
+          "operational_impact": "Need for budget reallocation, potential impact on other projects.",
+          "strategic_impact": "Reduced profitability, strain on financial planning."
+        },
+        "recommended_actions": [
+          "Review estimated costs against actuals for these shipments and investigate the reasons for variance.",
+          "Engage with vendors to understand cost drivers and negotiate better rates for future shipments.",
+          "Update cost estimation models with historical data to improve accuracy."
+        ]
+      }
+    ],
+    "strategic_opportunities": [
+      {
+        "opportunity_type": "Cost Optimization through Vendor Consolidation",
+        "market_potential": {
+          "revenue_impact": "Cost savings of 5-10% on shipping.",
+          "volume_impact": "Increased efficiency by focusing on 2-3 high-performing vendors.",
+          "competitive_advantage": "Streamlined logistics operations and better vendor negotiation power."
+        },
+        "implementation_roadmap": [
+          "Identify top-performing vendors based on reliability, cost-efficiency, and service quality.",
+          "Consolidate a higher volume of shipments with these preferred vendors.",
+          "Renegotiate contracts with these vendors to leverage increased volume for better rates and service level agreements.",
+          "Phase out or reduce engagement with underperforming vendors."
+        ],
+        "success_metrics": [
+          "Reduction in overall shipping costs.",
+          "Improvement in on-time delivery rates.",
+          "Increased vendor reliability scores."
+        ]
+      },
+      {
+        "opportunity_type": "Service Improvement via Route Optimization",
+        "market_potential": {
+          "revenue_impact": "Indirectly through improved customer satisfaction and reduced penalties.",
+          "volume_impact": "Potential to increase shipment volume by offering more reliable delivery times.",
+          "competitive_advantage": "Enhanced reputation for timely and dependable logistics."
+        },
+        "implementation_roadmap": [
+          "Analyze shipment data to identify corridors with consistently high delays or cancellations.",
+          "Investigate alternative routes or modes of transport for these high-risk corridors.",
+          "Pilot alternative routes with a subset of shipments and compare performance metrics.",
+          "Implement optimized routes based on successful pilot programs."
+        ],
+        "success_metrics": [
+          "Reduction in average shipment duration for targeted routes.",
+          "Decrease in cancellation and delay rates.",
+          "Improvement in customer satisfaction scores related to delivery times."
+        ]
+      }
+    ],
+    "intelligent_anomalies": [
+      {
+        "anomaly_type": "Unusually Long Duration",
+        "severity": "High",
+        "pattern_deviation": {
+          "expected_range": "1-15 days for most shipments",
+          "actual_values": "Shipments exceeding 20 days duration.",
+          "deviation_magnitude": "Greater than 5 days beyond typical maximum."
+        },
+        "root_cause_analysis": "Potential for significant disruptions such as prolonged customs holds, severe weather, port congestion, or major vendor operational issues.",
+        "corrective_strategy": "Immediate investigation into the specific shipment and vendor. Re-evaluate the entire supply chain for this consignment. Consider rerouting or alternative shipping solutions if feasible. Notify relevant stakeholders and customers about the severity of the delay."
+      },
+      {
+        "anomaly_type": "High Cost Variance",
+        "severity": "Medium",
+        "pattern_deviation": {
+          "expected_range": "Estimated Cost +/- 10%",
+          "actual_values": "Actual Shipment Cost exceeding Estimated Cost by more than 25%.",
+          "deviation_magnitude": "Significant deviation from budget."
+        },
+        "root_cause_analysis": "Could be due to unexpected surcharges, increased freight rates during transit, errors in initial estimation, or unauthorized additional services.",
+        "corrective_strategy": "Conduct a detailed audit of all costs associated with the shipment. Communicate with the vendor to understand the reasons for the cost overrun. If the variance is due to an error or unapproved charges, initiate a dispute resolution process. Update estimation parameters to prevent recurrence."
+      }
+    ]
+  }
+]

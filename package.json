@@ -1,0 +1,26 @@
+{
+  "name": "transenergy-dashboard",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-router-dom": "6.18.0",
+    "recharts": "2.6.2",
+    "leaflet": "1.9.4",
+    "react-leaflet": "4.2.1",
+    "clsx": "1.2.1",
+    "axios": "1.4.0",
+    "dayjs": "1.11.9"
+  },
+  "devDependencies": {
+    "vite": "5.1.1",
+    "@vitejs/plugin-react": "^5.0.0"
+  }
+}
